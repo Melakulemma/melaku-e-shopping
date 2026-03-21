@@ -4,7 +4,7 @@ let cartItems = [];
 async function fetchRecipes() {
     const recipeList = document.getElementById('recipe-list');
     try {
-        const response = await fetch('http://localhost:5000/api/recipes');
+        const response = await fetch('https://melaku-e-shopping.onrender.com');
         allRecipes = await response.json();
         renderRecipes(allRecipes);
     } catch (error) {
